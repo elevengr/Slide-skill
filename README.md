@@ -19,10 +19,10 @@ Funciona 100% offline: só HTML, CSS e JavaScript puro, sem frameworks, sem CDN 
 
    ```
    slides-html/
-   └── SKILL.md
+   └── skill.md
    ```
 
-2. Adicione a pasta (ou o `SKILL.md`) como skill no Claude.
+2. Adicione a pasta (ou o `skill.md`) como skill no Claude.
 3. Peça os slides em linguagem natural. Exemplos:
    - "Faz slides desse PDF sobre o meu trabalho de sociologia"
    - "Cria uma apresentação de pitch para o meu app de delivery"
@@ -72,7 +72,7 @@ Ela também segue uma lista de "tells de IA" a evitar, como cards idênticos com
 
 ```
 .
-├── SKILL.md      # a skill
+├── skill.md      # a skill
 └── README.md     # este arquivo
 ```
 
